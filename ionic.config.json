@@ -1,0 +1,7 @@
+{
+  "name": "PetAdoption",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

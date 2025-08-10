@@ -1,0 +1,21 @@
+<!-- submitted-forms.page.html -->
+<ion-header>
+  <ion-toolbar>
+
+    <ion-buttons slot="start">
+      <ion-back-button></ion-back-button>
+    </ion-buttons>
+    <ion-title>Submitted Forms</ion-title>
+
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <ion-list>
+    <ion-item *ngFor="let form of submittedForms">
+      <ion-label>Pet Name: {{ form.petName }}</ion-label>
+      <ion-label>Adopter Name: {{ form.adopterName }}</ion-label>
+      <!-- Add other form fields as needed -->
+    </ion-item>
+  </ion-list>
+</ion-content>

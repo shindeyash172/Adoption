@@ -1,0 +1,43 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button></ion-back-button>
+    </ion-buttons>
+    <ion-title>{{ 'Add Pet' }}</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <ion-card>
+    <ion-card-content>
+      <ion-card-title>{{"Add"}}</ion-card-title>
+      <ion-item>
+        <ion-label position="floating">Pet Name</ion-label>
+        <ion-input [(ngModel)]="PetName" id="name"></ion-input>
+      </ion-item>
+      <ion-item>
+        <ion-label position="floating">Current Owner Name</ion-label>
+        <ion-input [(ngModel)]="CurrentOwnerName" id="owner"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-label position="floating">Species</ion-label>
+        <ion-input [(ngModel)]="Species" id="species"></ion-input>
+      </ion-item>
+
+      <!-- <ion-item>
+        <ion-label position="floating">Age(in Months)</ion-label>
+        <ion-input [(ngModel)]="Age"></ion-input>
+      </ion-item> -->
+
+      <ion-item>
+        <ion-label position="floating">Shelter</ion-label>
+        <ion-input [(ngModel)]="Shelter" id="shelter"></ion-input>
+      </ion-item>
+    </ion-card-content>
+
+    <ion-button [routerLink]="['/pet-list']" (click)="addPet()" expand="full"
+      >Add</ion-button
+    >
+  </ion-card>
+</ion-content>

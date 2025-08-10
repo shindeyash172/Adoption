@@ -1,0 +1,31 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button></ion-back-button>
+    </ion-buttons>
+    
+    <ion-title>{{ pet?.name || 'Pet Details' }}</ion-title> <!-- Use safe navigation operator -->
+  </ion-toolbar>
+</ion-header>
+
+<ion-content *ngIf="pet">
+  <ion-card>
+    <ion-card-content>
+      <ion-card-title>{{ pet.name }}</ion-card-title>
+      <p>Species: {{ pet.species }}</p>
+      <p>Age: {{ pet.age }}</p>
+      <p>Shelter: {{ pet.shelter }}</p>
+      <p>Current Owner:{{ pet.owner }} </p>
+    </ion-card-content>
+  </ion-card>
+  <ion-button [routerLink]="['/adoption-form', pet]" expand="full">Adopt {{ pet.name }}</ion-button>
+</ion-content>
+
+<ion-content *ngIf="!pet">
+  <ion-card>
+    <ion-card-content>
+      <ion-card-title>Pet Not Found</ion-card-title>
+      <p>The specified pet could not be found.</p>
+    </ion-card-content>
+  </ion-card>
+</ion-content>

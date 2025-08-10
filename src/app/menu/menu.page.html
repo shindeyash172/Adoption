@@ -1,0 +1,16 @@
+<ion-menu contentId="main-content">
+  <ion-header>
+    <ion-toolbar>
+      <ion-title>Menu</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-content>
+    <ion-list>
+      <ion-item routerLink="/profile" (click)="profile()">Profile</ion-item>
+      <ion-item routerLink="/add-pet">Add Your Pet For Adoption</ion-item>
+      <ion-item routerLink="/settings">Settings</ion-item>
+      <ion-item routerLink="/pet-list" (click)="logout()">Logout</ion-item>
+    </ion-list>
+  </ion-content>
+</ion-menu>
+<ion-router-outlet id="main-content"></ion-router-outlet>
